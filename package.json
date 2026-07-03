@@ -1,0 +1,23 @@
+{
+  "name": "learnplaywright",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {},
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/girisukumar86/LearnPlaywright.git"
+  },
+  "keywords": [],
+  "author": "Giridhara Prasad S ",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/girisukumar86/LearnPlaywright/issues"
+  },
+  "homepage": "https://github.com/girisukumar86/LearnPlaywright#readme",
+  "devDependencies": {
+    "@playwright/test": "^1.61.1",
+    "@types/node": "^25.9.3"
+  }
+}
